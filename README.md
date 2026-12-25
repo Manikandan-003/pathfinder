@@ -49,7 +49,7 @@ Learning Outcomes
 
 Author
 
-[Your Name]
+Manikandan S
 
 License
 
